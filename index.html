@@ -1,0 +1,309 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For My Half Plate ❤️</title>
+
+    <link rel="stylesheet" href="ak.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Dancing+Script:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Background Music -->
+    <audio id="bgMusic" loop>
+        <source src="perfect.mp3" type="audio/mp3">
+    </audio>
+
+    <!-- Falling Petals -->
+    <div id="petalContainer"></div>
+
+    <!-- PASSWORD SCREEN -->
+    <section class="password-screen" id="passwordScreen">
+
+        <div class="lock-icon">🔐</div>
+
+        <p class="small-text">A SECRET PLACE FOR SOMEONE SPECIAL</p>
+
+        <h1>Hey, My Ghanti! ♡</h1>
+
+        <p class="password-description">
+            This little world is locked.
+            Only one special girl knows the key.
+        </p>
+
+        <form id="passwordForm" class="password-box">
+
+            <label for="passwordInput">
+                Enter our secret password
+            </label>
+
+            <input
+                type="password"
+                id="passwordInput"
+                placeholder="Your secret password..."
+                autocomplete="off"
+                required
+            >
+
+            <button type="submit" class="main-btn">
+                Unlock My Surprise ♡
+            </button>
+
+            <p id="passwordMessage"></p>
+
+        </form>
+
+        <p class="bottom-note">Made with love, just for you ❤️</p>
+
+    </section>
+
+
+    <!-- ENVELOPE SCREEN -->
+    <section class="opening" id="opening">
+
+        <div class="envelope" id="envelope">
+            <div class="envelope-flap"></div>
+            <div class="envelope-heart">♥</div>
+        </div>
+
+        <p class="small-text">A LITTLE SURPRISE FOR YOU</p>
+
+        <h1>Hey, My Half Plate!</h1>
+
+        <p class="intro">
+            Someone has made a little world just for you...
+        </p>
+
+        <button id="openBtn" class="main-btn">
+            Open Your Surprise ♡
+        </button>
+
+    </section>
+
+
+    <!-- MAIN WEBSITE -->
+    <main id="mainContent" class="hidden">
+
+        <!-- HERO -->
+        <header class="hero">
+
+            <p class="small-text">
+                TO THE MOST SPECIAL PERSON IN MY LIFE
+            </p>
+
+            <h1>
+                Happy Birthday,<br>
+                <span>My Jaan ❤️</span>
+            </h1>
+
+            <p class="hero-message">
+                To my favourite human, my Half Plate,
+                my Ghanti, my Bacha...
+                this little corner of the internet belongs to you.
+            </p>
+
+            <button class="main-btn" id="startStoryBtn">
+                Start Our Story ↓
+            </button>
+
+            <div class="music-control">
+                <button id="musicBtn">♫ Play Our Music</button>
+            </div>
+
+            <!-- Countdown -->
+            <div class="countdown-box">
+
+                <p>COUNTING DOWN TO YOUR SPECIAL DAY</p>
+
+                <div class="countdown">
+
+                    <div>
+                        <span id="days">00</span>
+                        <small>Days</small>
+                    </div>
+
+                    <div>
+                        <span id="hours">00</span>
+                        <small>Hours</small>
+                    </div>
+
+                    <div>
+                        <span id="minutes">00</span>
+                        <small>Minutes</small>
+                    </div>
+
+                    <div>
+                        <span id="seconds">00</span>
+                        <small>Seconds</small>
+                    </div>
+
+                </div>
+
+                <h3 id="birthdayStatus"></h3>
+
+            </div>
+
+        </header>
+
+
+        <!-- MEMORIES -->
+        <section class="section" id="memories">
+
+            <p class="small-text">A COLLECTION OF LITTLE MOMENTS</p>
+
+            <h2>Our Beautiful Memories</h2>
+
+            <p class="section-description">
+                Some moments become memories.
+                Some memories become our favourite stories.
+            </p>
+
+            <div class="gallery">
+
+                <figure class="photo-card">
+                    <img src="her1.jpg" alt="Her beautiful picture">
+                    <figcaption>My favourite smile ♡</figcaption>
+                </figure>
+
+                <figure class="photo-card">
+                    <img src="us1.jpg" alt="Our memory together">
+                    <figcaption>My favourite person.</figcaption>
+                </figure>
+
+                <figure class="photo-card">
+                    <img src="her2.jpg" alt="Her lovely picture">
+                    <figcaption>My pretty girl.</figcaption>
+                </figure>
+
+                <figure class="photo-card">
+                    <img src="us2.jpg" alt="Our special memory">
+                    <figcaption>Us, always. ❤️</figcaption>
+                </figure>
+
+            </div>
+
+        </section>
+
+
+        <!-- LOVE LETTER -->
+        <section class="letter-section">
+
+            <p class="small-text">SOMETHING FROM MY HEART</p>
+
+            <h2>A Letter For You 💌</h2>
+
+            <div class="letter">
+
+                <h3>My Jaan,</h3>
+
+                <p id="typedLetter"></p>
+
+                <p class="signature">
+                    Forever yours,<br>
+                    Your favourite person ❤️
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- REASONS -->
+        <section class="section reasons-section">
+
+            <p class="small-text">A LITTLE CONFESSION</p>
+
+            <h2>Why I Love You</h2>
+
+            <p class="section-description">
+                Click the button, Bacha.
+                I have a few things to tell you.
+            </p>
+
+            <div class="reason-card">
+
+                <span id="reasonNumber">01 / 08</span>
+
+                <h3 id="reasonText">
+                    Because your smile makes my day.
+                </h3>
+
+                <button id="reasonBtn" class="main-btn">
+                    Tell Me More ❤️
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- BIRTHDAY CAKE -->
+        <section class="birthday-section">
+
+            <p class="small-text">YOUR SPECIAL DAY</p>
+
+            <h2>Make A Wish, Jaan! 🎂</h2>
+
+            <p class="section-description">
+                Close your eyes, make a wish and blow out the candle.
+            </p>
+
+            <div class="cake" id="cake">
+
+                <div class="candle">
+
+                    <div class="flame" id="flame"></div>
+
+                </div>
+
+                <div class="cake-top"></div>
+
+                <div class="cake-middle"></div>
+
+                <div class="cake-bottom"></div>
+
+            </div>
+
+            <p id="cakeMessage">
+                One wish, a thousand dreams. ❤️
+            </p>
+
+            <button class="main-btn" id="wishBtn">
+                Blow The Candle ✨
+            </button>
+
+            <h2 class="final-message" id="finalMessage">
+                Happy Birthday, My Love! ❤️
+            </h2>
+
+            <p id="finalSubmessage" class="final-submessage">
+                No matter how many birthdays pass,
+                I will always choose you.
+            </p>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer>
+
+            <p>Made with endless love, just for you. ♡</p>
+
+            <p>Forever my Half Plate. ❤️</p>
+
+            <small>21 December · A special day for my special girl.</small>
+
+        </footer>
+
+    </main>
+
+    <script src="ak.js">
+    </script>
+
+</body>
+</html>
